@@ -1,3 +1,8 @@
+## Unreleased
+
+* Migrated Android compilation to built-in Kotlin
+* Raised the minimum Dart SDK to 3.12.0 and Flutter SDK to 3.44.0
+
 ## 0.7.1
 
 * Added `hasSigningCertificate` method (including the option to use UID)
